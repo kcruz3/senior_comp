@@ -1,0 +1,2 @@
+10.24.212.217 - - [10/Nov/2024:23:11:48] "GET /movies/ HTTP/1.1" 500 2954 "" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
+10.24.212.217 - - [10/Nov/2024:23:11:48] "GET /movies/ HTTP/1.1" 500 2954 "" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"

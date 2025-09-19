@@ -1,0 +1,128 @@
+[10/Nov/2024:23:11:38] ENGINE Listening for SIGTERM.
+[10/Nov/2024:23:11:38] ENGINE Listening for SIGHUP.
+[10/Nov/2024:23:11:38] ENGINE Listening for SIGUSR1.
+[10/Nov/2024:23:11:38] ENGINE Bus STARTING
+[10/Nov/2024:23:11:38] ENGINE Started monitor thread 'Autoreloader'.
+[10/Nov/2024:23:11:38] ENGINE Serving on http://student05.cse.nd.edu:52014
+[10/Nov/2024:23:11:38] ENGINE Bus STARTED
+[10/Nov/2024:23:11:46] ENGINE Restarting because /escnfs/home/kcruz3/cherrypy/service.py changed.
+[10/Nov/2024:23:11:46] ENGINE Stopped thread 'Autoreloader'.
+[10/Nov/2024:23:11:46] ENGINE Bus STOPPING
+[10/Nov/2024:23:11:46] ENGINE HTTP Server cherrypy._cpwsgi_server.CPWSGIServer(('129.74.152.125', 52014)) shut down
+[10/Nov/2024:23:11:46] ENGINE Bus STOPPED
+[10/Nov/2024:23:11:46] ENGINE Bus EXITING
+[10/Nov/2024:23:11:46] ENGINE Bus EXITED
+[10/Nov/2024:23:11:46] ENGINE Waiting for child threads to terminate...
+[10/Nov/2024:23:11:46] ENGINE Re-spawning python3 main.py
+[10/Nov/2024:23:11:47] ENGINE Listening for SIGTERM.
+[10/Nov/2024:23:11:47] ENGINE Listening for SIGHUP.
+[10/Nov/2024:23:11:47] ENGINE Listening for SIGUSR1.
+[10/Nov/2024:23:11:47] ENGINE Bus STARTING
+[10/Nov/2024:23:11:47] ENGINE Started monitor thread 'Autoreloader'.
+[10/Nov/2024:23:11:47] ENGINE Serving on http://student05.cse.nd.edu:52014
+[10/Nov/2024:23:11:47] ENGINE Bus STARTED
+[10/Nov/2024:23:11:48] HTTP 
+Traceback (most recent call last):
+  File "/escnfs/home/cmc/public/python/lib/python3.6/inspect.py", line 1126, in getfullargspec
+    sigcls=Signature)
+  File "/escnfs/home/cmc/public/python/lib/python3.6/inspect.py", line 2193, in _signature_from_callable
+    raise TypeError('{!r} is not a callable object'.format(obj))
+TypeError: <service.MovieService object at 0x7f99be13a908> is not a callable object
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cpdispatch.py", line 58, in __call__
+    test_callable_spec(self.callable, self.args, self.kwargs)
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cpdispatch.py", line 89, in test_callable_spec
+    (args, varargs, varkw, defaults) = getargspec(callable)
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cpdispatch.py", line 210, in getargspec
+    return inspect.getfullargspec(callable)[:4]
+  File "/escnfs/home/cmc/public/python/lib/python3.6/inspect.py", line 1132, in getfullargspec
+    raise TypeError('unsupported callable') from ex
+TypeError: unsupported callable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cprequest.py", line 638, in respond
+    self._do_respond(path_info)
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cprequest.py", line 697, in _do_respond
+    response.body = self.handler()
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/lib/encoding.py", line 223, in __call__
+    self.body = self.oldhandler(*args, **kwargs)
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cpdispatch.py", line 62, in __call__
+    raise x
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cpdispatch.py", line 54, in __call__
+    return self.callable(*self.args, **self.kwargs)
+TypeError: 'MovieService' object is not callable
+[10/Nov/2024:23:11:48] HTTP 
+Request Headers:
+  Remote-Addr: 10.24.212.217
+  HOST: student05.cse.nd.edu:52014
+  CONNECTION: keep-alive
+  CACHE-CONTROL: max-age=0
+  DNT: 1
+  UPGRADE-INSECURE-REQUESTS: 1
+  USER-AGENT: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+  ACCEPT: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+  ACCEPT-ENCODING: gzip, deflate
+  ACCEPT-LANGUAGE: en-US,en;q=0.9
+  COOKIE: _ga_GK0009JCCH=GS1.1.1724946155.1.0.1724946268.0.0.0; _ga=GA1.1.1291695242.1724115737; nmstat=a3adbbf4-95f6-0d02-3613-07c63cb35b61; _ga_GJSTH5JWWB=GS1.1.1727736676.1.1.1727736732.4.0.0; _ga_XLFPK5YR1F=GS1.1.1730256115.2.0.1730256115.0.0.0; _ga_YYX72BZTC7=GS1.1.1730597079.4.0.1730597079.0.0.0; _ga_P0KSPZHDQK=GS1.1.1730836517.33.1.1730837479.0.0.0; _ga_5HWQMJB6ZC=GS1.1.1730921728.35.0.1730921735.0.0.0; _ga_G2GMP1HJN6=GS1.1.1730921728.2.0.1730921735.0.0.0; _ga_H8XH1Q09XD=GS1.1.1730921703.4.1.1730921945.0.0.0; _ga_8ZBR9LY5WQ=GS1.1.1730921705.8.1.1730921945.0.0.0
+[10/Nov/2024:23:11:48] HTTP 
+Traceback (most recent call last):
+  File "/escnfs/home/cmc/public/python/lib/python3.6/inspect.py", line 1126, in getfullargspec
+    sigcls=Signature)
+  File "/escnfs/home/cmc/public/python/lib/python3.6/inspect.py", line 2193, in _signature_from_callable
+    raise TypeError('{!r} is not a callable object'.format(obj))
+TypeError: <service.MovieService object at 0x7f99be13a908> is not a callable object
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cpdispatch.py", line 58, in __call__
+    test_callable_spec(self.callable, self.args, self.kwargs)
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cpdispatch.py", line 89, in test_callable_spec
+    (args, varargs, varkw, defaults) = getargspec(callable)
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cpdispatch.py", line 210, in getargspec
+    return inspect.getfullargspec(callable)[:4]
+  File "/escnfs/home/cmc/public/python/lib/python3.6/inspect.py", line 1132, in getfullargspec
+    raise TypeError('unsupported callable') from ex
+TypeError: unsupported callable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cprequest.py", line 638, in respond
+    self._do_respond(path_info)
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cprequest.py", line 697, in _do_respond
+    response.body = self.handler()
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/lib/encoding.py", line 223, in __call__
+    self.body = self.oldhandler(*args, **kwargs)
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cpdispatch.py", line 62, in __call__
+    raise x
+  File "/escnfs/home/cmc/public/python/lib/python3.6/site-packages/cherrypy/_cpdispatch.py", line 54, in __call__
+    return self.callable(*self.args, **self.kwargs)
+TypeError: 'MovieService' object is not callable
+[10/Nov/2024:23:11:48] HTTP 
+Request Headers:
+  Remote-Addr: 10.24.212.217
+  HOST: student05.cse.nd.edu:52014
+  CONNECTION: keep-alive
+  CACHE-CONTROL: max-age=0
+  DNT: 1
+  UPGRADE-INSECURE-REQUESTS: 1
+  USER-AGENT: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+  ACCEPT: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+  ACCEPT-ENCODING: gzip, deflate
+  ACCEPT-LANGUAGE: en-US,en;q=0.9
+  COOKIE: _ga_GK0009JCCH=GS1.1.1724946155.1.0.1724946268.0.0.0; _ga=GA1.1.1291695242.1724115737; nmstat=a3adbbf4-95f6-0d02-3613-07c63cb35b61; _ga_GJSTH5JWWB=GS1.1.1727736676.1.1.1727736732.4.0.0; _ga_XLFPK5YR1F=GS1.1.1730256115.2.0.1730256115.0.0.0; _ga_YYX72BZTC7=GS1.1.1730597079.4.0.1730597079.0.0.0; _ga_P0KSPZHDQK=GS1.1.1730836517.33.1.1730837479.0.0.0; _ga_5HWQMJB6ZC=GS1.1.1730921728.35.0.1730921735.0.0.0; _ga_G2GMP1HJN6=GS1.1.1730921728.2.0.1730921735.0.0.0; _ga_H8XH1Q09XD=GS1.1.1730921703.4.1.1730921945.0.0.0; _ga_8ZBR9LY5WQ=GS1.1.1730921705.8.1.1730921945.0.0.0
+[10/Nov/2024:23:11:57] ENGINE Restarting because /escnfs/home/kcruz3/cherrypy/main.py changed.
+[10/Nov/2024:23:11:57] ENGINE Stopped thread 'Autoreloader'.
+[10/Nov/2024:23:11:57] ENGINE Bus STOPPING
+[10/Nov/2024:23:11:57] ENGINE HTTP Server cherrypy._cpwsgi_server.CPWSGIServer(('129.74.152.125', 52014)) shut down
+[10/Nov/2024:23:11:57] ENGINE Bus STOPPED
+[10/Nov/2024:23:11:57] ENGINE Bus EXITING
+[10/Nov/2024:23:11:57] ENGINE Bus EXITED
+[10/Nov/2024:23:11:57] ENGINE Waiting for child threads to terminate...
+[10/Nov/2024:23:11:57] ENGINE Re-spawning python3 main.py
